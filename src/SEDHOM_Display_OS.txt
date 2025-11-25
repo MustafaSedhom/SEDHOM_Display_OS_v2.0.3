@@ -1,0 +1,46 @@
+//=======================================================================================================//
+// name    : Mustafa Shawky Sedhom Esawi Madian.
+// company : SEDHOM.
+// Job     : Embedded Software & Hardware Engineer & Flutter Developer.
+// Email   : elmohandes24680@gmail.com.
+// country : Egypt.
+// Phone   : +201144962908.
+// Born    : 22/02/2006.
+// languge : Arabic.
+//=======================================================================================================//
+
+//=======================================================================================================//
+// project name            : SEDHOM Display OS Project
+//
+// last project version    : version v2.0.1
+//
+// updated project version : version v2.0.3
+//
+// project descriptions    : this project draw widgets and icon on tft sheild display 
+//                           for arduino and esp and stm mcu.
+//
+// what is updates do      : add some widgets handlig some files to make updates easily
+//                           like adding ID_card_icon and example in main code.
+//
+// How can you add SEDHOM OS in your project => 
+//    1 -> on arduino ide put SEDHOM_Display_OS folder in your project in same path main.ino file
+//         add in main file include lib by adding this line in your project
+//              #include "SEDHOM_Display_OS/SEDHOM_Display_OS.h" 
+//         and you can use all properties in SEDHOM OS.
+//         you shoud include some library in your projects like 
+//             A -> Mcufreind_kbv.
+//             B -> Adafruit GFX.
+//             C -> Adafruit BusIO.
+//             D -> Adafruit_TouchScreen.
+//
+//    2 -> on platformino in vscode put SEDHOM_Display_OS folder 
+//         in your project in same path main.cpp file
+//         in src folder add in main file include lib by adding this line in your project
+//              #include "SEDHOM_Display_OS/SEDHOM_Display_OS.h" 
+//         and you can use all properties in SEDHOM OS.
+//         you shoud include some library in your projects like in lib Folders
+//             A -> Mcufreind_kbv.
+//             B -> Adafruit GFX.
+//             C -> Adafruit BusIO.
+//             D -> Adafruit_TouchScreen.
+//=======================================================================================================//
